@@ -1,0 +1,6 @@
+// user-service/app/api/users/route.js
+export async function GET() {
+  return Response.json([
+    { id: 1, nama: "Andi" },
+  ]);
+}

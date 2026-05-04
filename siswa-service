@@ -1,0 +1,6 @@
+// siswa-service/app/api/siswa/route.js
+export async function GET() {
+  return Response.json([
+    { id: 1, nama: "Budi" },
+  ]);
+}
